@@ -151,7 +151,6 @@ export default function Month() {
     };
 
     const onTodayClick = () => {
-        console.log("onTodayClick");
         datePicker?.select(DayPilot.Date.today());
     };
 
@@ -214,7 +213,6 @@ export default function Month() {
         if (modal.canceled) {
             return;
         }
-        // console.log("modal.result", modal.result, calendar);
         calendar?.events.add({
             start: args.start,
             end: args.end,
